@@ -1,0 +1,11 @@
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-F_Cu.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-B_Cu.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-F_Paste.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-B_Paste.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-F_Mask.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-B_Mask.gbr'.
+Plotted to 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\saiqb\Downloads\PandaExpressCounter\MyPathfinder-job.gbrjob'.
+Info: Done.
